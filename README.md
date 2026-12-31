@@ -1,6 +1,6 @@
 # Noise-floor response
 
-Code for the noise-floor response described in Supplementary Material S4 of [paper citation to be added].
+Code for the noise-floor response described in Supplementary Material S4 of [Beal et al., submitted].
 
 The noise-floor response is the percentage of genes whose treated-vs-control difference exceeds the noise floor: the 99th percentile of differences between replicate samples of the same condition. It compares the size of a transcriptional response between groups of cells that differ greatly in number, where counts of differentially expressed genes mostly reflect statistical power.
 
